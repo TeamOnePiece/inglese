@@ -1,0 +1,14 @@
+{
+  "name": "Inglese in 20 minuti",
+  "short_name": "Inglese",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#2f6fde",
+  "lang": "it",
+  "icons": [
+    {"src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
